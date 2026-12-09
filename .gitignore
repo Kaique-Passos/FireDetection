@@ -14,6 +14,9 @@
 # best on-training model
 /models/saved/**/best_model_*.pth
 
+# monografia (arquivos pessoais, nunca vão para o repositório)
+/monografia/
+
 # editors and cache folders
 /.spyproject
 **/__pycache__
