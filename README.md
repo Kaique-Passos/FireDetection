@@ -2,7 +2,7 @@
 
 Comparação de redes neurais convolucionais (CNNs) na detecção de fogo em imagens, com validação cruzada k-fold estratificada e comparação estatística pelo teste de Wilcoxon.
 
-Este projeto foi baseado no repositório da KutralNet, de Angel Ayala et al.: [angel-ayala/kutralnet](https://github.com/angel-ayala/kutralnet), que contém a implementação original do artigo *KutralNet: A Portable Deep Learning Model for Fire Recognition*. A partir dele, foram adicionados outros modelos, o treinamento com k-fold e os notebooks de comparação e de medição de custo computacional.
+Este projeto foi baseado no repositório da KutralNet [angel-ayala/kutralnet](https://github.com/angel-ayala/kutralnet).
 
 ## Notebooks
 
