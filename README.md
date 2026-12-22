@@ -1,5 +1,11 @@
 # FireDetection
 
+Comparação de redes neurais convolucionais (CNNs) na detecção de fogo em imagens, com validação cruzada k-fold estratificada e comparação estatística pelo teste de Wilcoxon.
+
+Este projeto foi baseado no repositório da KutralNet, de Angel Ayala et al.: [angel-ayala/kutralnet](https://github.com/angel-ayala/kutralnet), que contém a implementação original do artigo *KutralNet: A Portable Deep Learning Model for Fire Recognition*. A partir dele, foram adicionados outros modelos, o treinamento com k-fold e os notebooks de comparação e de medição de custo computacional.
+
+## Notebooks
+
 Código para treinamento da KutralNet Mobile Octave  
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_KutralNet.ipynb)
 
