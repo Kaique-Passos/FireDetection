@@ -4,34 +4,32 @@ Comparação de redes neurais convolucionais (CNNs) na detecção de fogo em ima
 
 Este projeto foi baseado no repositório da KutralNet [angel-ayala/kutralnet](https://github.com/angel-ayala/kutralnet).
 
-## Notebooks
+## Como usar
 
-Código para treinamento da KutralNet Mobile Octave  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_KutralNet.ipynb)
+Os notebooks rodam no Google Colab, sem instalar nada no computador. É preciso ter uma conta Google: os resultados são salvos no seu Google Drive, em `MyDrive/historico_treinamentos`, e os passos 2 e 3 os leem de lá.
 
-Código para treinamento da MobileNetV3  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_MobileNetV3.ipynb)
+**1. Treinar os modelos → 2. Comparar os resultados → 3. Medir o custo computacional**
 
-Código para treinamento da ShuffleNetV2  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_ShuffleNetV2.ipynb)
+### Passo 1: Treinar os modelos
 
-Código para treinamento da EfficientNet-B0  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_EfficientNetB0.ipynb)
+Em cada notebook, selecione a GPU (*Ambiente de execução → Alterar o tipo de ambiente de execução → GPU T4*), clique em *Executar tudo* e autorize o acesso ao Drive. Os passos 2 e 3 precisam dos cinco treinos concluídos. Se o Colab desconectar, execute de novo: os folds já concluídos são pulados.
 
-Código para treinamento da SqueezeNet 1.1  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_SqueezeNet.ipynb)
+| Modelo | Notebook |
+|---|---|
+| KutralNet Mobile Octave | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_KutralNet.ipynb) |
+| SqueezeNet 1.1 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_SqueezeNet.ipynb) |
+| ShuffleNetV2 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_ShuffleNetV2.ipynb) |
+| MobileNetV4 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_MobileNetV4.ipynb) |
+| ConvNeXt V2 Atto | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_ConvNeXtV2.ipynb) |
 
-Código para treinamento da ResNet-18  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_ResNet18.ipynb)
+### Passo 2: Comparar os modelos
 
-Código para treinamento da ConvNeXt V2 Atto  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_ConvNeXtV2.ipynb)
+Métricas, testes estatísticos, ranking e matrizes de confusão. Não precisa de GPU.
 
-Código para treinamento da MobileNetV4  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Treinamento_MobileNetV4.ipynb)
-
-Código para comparação dos modelos  
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Comparacao_Modelos.ipynb)
 
-Código para medição do custo computacional (parâmetros, MACs e tempo de inferência)  
+### Passo 3: Medir o custo computacional
+
+Parâmetros, MACs e tempo de inferência na GPU e na CPU. Selecione a GPU T4, como no passo 1.
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaique-Passos/FireDetection/blob/main/Medicao_Custo.ipynb)
